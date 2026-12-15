@@ -2,7 +2,7 @@
 
 Author: Hitesh Sinha
 
-A Spring Boot 4.1.2 and PostgreSQL API for developer profiles and projects. Requires Java 17 or newer and PostgreSQL. Start with `./mvnw spring-boot:run` after creating the database configured in `src/main/resources/application.properties` (`devconnectB`, user `devconnect_b`). Set `DB_PASSWORD` in your environment. To use another database, override `spring.datasource.url`, `spring.datasource.username`, and `spring.datasource.password` with Spring command-line arguments or environment variables. Hibernate creates and updates the tables on startup.
+A Spring Boot 4.1.2 and PostgreSQL API for developer profiles and projects, based on the Group B starter repository. Requires Java 17 or newer and PostgreSQL. Create a local `devconnectB` database, set `DB_USERNAME` and `DB_PASSWORD` in your environment for a PostgreSQL role with access to it, then start with `./mvnw spring-boot:run`. Set `DB_URL` to override the default `jdbc:postgresql://localhost:5432/devconnectB` address. Hibernate creates and updates the tables on startup.
 
 Skills are existing related records. Seed them before using `skillIds`, for example:
 
