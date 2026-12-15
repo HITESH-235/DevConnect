@@ -1,6 +1,6 @@
 # DevConnect Lab 01
 
-Group: HITESH-235
+Author: Hitesh Sinha
 
 A Spring Boot 4.1.2 and PostgreSQL API for developer profiles and projects. Requires Java 17 or newer and PostgreSQL. Start with `./mvnw spring-boot:run` after creating the database configured in `src/main/resources/application.properties` (`devconnectB`, user `devconnect_b`). Set `DB_PASSWORD` in your environment. To use another database, override `spring.datasource.url`, `spring.datasource.username`, and `spring.datasource.password` with Spring command-line arguments or environment variables. Hibernate creates and updates the tables on startup.
 
